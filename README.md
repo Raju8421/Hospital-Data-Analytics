@@ -2,8 +2,6 @@
 ## 📌 Project Overview
 This project focuses on analyzing hospital data using **Power BI and SQL** to generate meaningful insights into patient admissions, hospital revenue, doctor performance, department distribution, and payment methods.
 The goal is to transform hospital data into actionable insights through SQL queries and an interactive Power BI dashboard.
-## 📊 Power BI Dashboard
-![Hospital Data Analytics Dashboard]![Hospital Dashboard](Images/Hospital_Dashboard.png)
 ### Dashboard Highlights
 - Total Revenue: ₹9.5001 Million
 - Revenue Analysis by City
@@ -65,6 +63,7 @@ Hospital-Data-Analytics/
 - Improved data visualization and analytical skills.
 ## 👨‍💻 Author
 Raju Lakhagoudar
+
 **Data Analytics Project**
 Skills: SQL | Power BI | Data Analysis | Data Visualization
 ---
